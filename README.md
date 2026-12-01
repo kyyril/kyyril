@@ -31,7 +31,8 @@ TypeScript                 56 mins               ██▒░░░░░░░�
 
 <!-- Languages & Tools -->
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=go,typescript,python,nodejs,csharp,react,nextjs,laravel,svelte,astro" /><br/>
+  <img src="https://skillicons.dev/icons?i=go,typescript,python,nodejs,csharp,react,nextjs,laravel,svelte,astro" />
+  ![C#](https://img.shields.io/badge/C%23-239120?style=for-the-badge&logo=csharp&logoColor=white)<br/>
   <img src="https://skillicons.dev/icons?i=postgresql,mysql,mongodb,sqlite,redis,rabbitmq,docker,kubernetes,nginx,grafana,prometheus,aws" />
 </p>
 
