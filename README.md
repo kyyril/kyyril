@@ -31,7 +31,7 @@ TypeScript                 56 mins               ██▒░░░░░░░�
 
 <!-- Languages & Tools -->
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=go,typescript,python,nodejs,c,react,nextjs,svelte,astro" /><br/>
+  <img src="https://skillicons.dev/icons?i=go,typescript,python,nodejs,c,react,nextjs,laravel,svelte,astro" /><br/>
   <img src="https://skillicons.dev/icons?i=postgresql,mysql,mongodb,sqlite,redis,rabbitmq,docker,kubernetes,nginx,grafana,prometheus,aws" />
 </p>
 
