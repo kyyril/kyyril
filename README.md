@@ -14,8 +14,7 @@
 <!--START_SECTION:waka-->
 
 ```txt
-Other   9 mins                ███████████████░░░░░░░░░░   60.46 %
-TeX     6 mins                ██████████░░░░░░░░░░░░░░░   39.54 %
+No activity tracked
 ```
 
 <!--END_SECTION:waka--> 
